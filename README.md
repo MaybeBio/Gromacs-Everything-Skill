@@ -28,7 +28,7 @@
 >
 > [Official 2026.2 Manual](./books/manual-2026.2.pdf) | [Online Version](https://manual.gromacs.org/2026.2/manual-2026.2.pdf) 
 >
-> [Justin Lemkul Tutorials](./books/mdtutorials/) | [中文手册](./books/gromacs中文手册/)
+> [Justin Lemkul Tutorials](http://www.mdtutorials.com/gmx/) | [中文手册](./books/gromacs中文手册/)
 > 
 > [Skill](./SKILL.md) | [Cheatsheet](./cheatsheet.md) | [Glossary](./glossary.md) | [Patterns](./patterns.md)
 
